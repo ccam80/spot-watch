@@ -61,7 +61,7 @@
 <text x="488" y="45">7</text>
 <rect x="504" y="30" width="21" height="21" fill="rgb(43,234,43)"/>
 <text x="510" y="45">8</text>
-<rect x="526" y="30" width="21" height="21" fill="rgb(76,217,76)"/>
+<rect x="526" y="30" width="21" height="21" fill="rgb(75,218,75)"/>
 <text x="532" y="45">7</text>
 <rect x="548" y="30" width="21" height="21" fill="rgb(64,223,64)"/>
 <text x="554" y="45">7</text>
@@ -208,7 +208,7 @@
 <text x="488" y="111">5</text>
 <rect x="504" y="96" width="21" height="21" fill="rgb(116,197,116)"/>
 <text x="510" y="111">5</text>
-<rect x="526" y="96" width="21" height="21" fill="rgb(78,216,78)"/>
+<rect x="526" y="96" width="21" height="21" fill="rgb(80,215,80)"/>
 <text x="532" y="111">7</text>
 <rect x="548" y="96" width="21" height="21" fill="rgb(53,229,53)"/>
 <text x="554" y="111">8</text>
@@ -257,7 +257,7 @@
 <text x="488" y="133">5</text>
 <rect x="504" y="118" width="21" height="21" fill="rgb(102,204,102)"/>
 <text x="510" y="133">6</text>
-<rect x="526" y="118" width="21" height="21" fill="rgb(96,207,96)"/>
+<rect x="526" y="118" width="21" height="21" fill="rgb(94,208,94)"/>
 <text x="532" y="133">6</text>
 <rect x="548" y="118" width="21" height="21" fill="rgb(103,204,103)"/>
 <text x="554" y="133">6</text>
@@ -306,7 +306,7 @@
 <text x="488" y="155">5</text>
 <rect x="504" y="140" width="21" height="21" fill="rgb(153,179,153)"/>
 <text x="510" y="155">4</text>
-<rect x="526" y="140" width="21" height="21" fill="rgb(180,165,180)"/>
+<rect x="526" y="140" width="21" height="21" fill="rgb(179,166,179)"/>
 <text x="532" y="155">3</text>
 <rect x="548" y="140" width="21" height="21" fill="rgb(147,182,147)"/>
 <text x="554" y="155">4</text>
@@ -404,7 +404,7 @@
 <text x="488" y="199">6</text>
 <rect x="504" y="184" width="21" height="21" fill="rgb(109,201,109)"/>
 <text x="510" y="199">6</text>
-<rect x="526" y="184" width="21" height="21" fill="rgb(101,205,101)"/>
+<rect x="526" y="184" width="21" height="21" fill="rgb(99,206,99)"/>
 <text x="532" y="199">6</text>
 <rect x="548" y="184" width="21" height="21" fill="rgb(82,214,82)"/>
 <text x="554" y="199">7</text>
