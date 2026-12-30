@@ -1,34 +1,34 @@
 # Spot placement score log
 
-Generated 2026-12-30 19:12 UTC. Scores are 1–10; a region counts as available at ≥ 5. The single-type set is scored low by design (EC2 wants three or more instance types); read it relative to itself over time and use the trio set as the calibrated reference.
+Generated 2026-12-30 20:13 UTC. Scores are 1–10; a region counts as available at ≥ 5. The single-type set is scored low by design (EC2 wants three or more instance types); read it relative to itself over time and use the trio set as the calibrated reference.
 
 ## g5.xlarge (g5.xlarge)
 
 | region | samples | hours ≥ 5 | mean score | latest |
 |---|---|---|---|---|
-| ap-east-1 | 800 | 53% | 5.4 | 9 (12-30 19:12Z) |
-| ap-northeast-1 | 800 | 18% | 2.9 | 2 (12-30 19:12Z) |
-| ap-northeast-2 | 800 | 72% | 7.1 | 9 (12-30 19:12Z) |
-| ap-south-1 | 800 | 5% | 1.7 | 1 (12-30 19:12Z) |
-| ap-southeast-2 | 800 | 5% | 1.3 | 1 (12-30 19:12Z) |
-| ap-southeast-3 | 800 | 32% | 3.5 | 5 (12-30 19:12Z) |
-| us-east-1 | 800 | 16% | 3.1 | 1 (12-30 19:12Z) |
-| us-east-2 | 800 | 38% | 4.3 | 9 (12-30 19:12Z) |
-| us-west-2 | 800 | 23% | 3.2 | 4 (12-30 19:12Z) |
+| ap-east-1 | 801 | 53% | 5.5 | 9 (12-30 20:13Z) |
+| ap-northeast-1 | 801 | 18% | 2.9 | 2 (12-30 20:13Z) |
+| ap-northeast-2 | 801 | 72% | 7.1 | 9 (12-30 20:13Z) |
+| ap-south-1 | 801 | 5% | 1.7 | 1 (12-30 20:13Z) |
+| ap-southeast-2 | 801 | 5% | 1.3 | 1 (12-30 20:13Z) |
+| ap-southeast-3 | 801 | 32% | 3.5 | 7 (12-30 20:13Z) |
+| us-east-1 | 801 | 17% | 3.1 | 5 (12-30 20:13Z) |
+| us-east-2 | 801 | 38% | 4.3 | 9 (12-30 20:13Z) |
+| us-west-2 | 801 | 23% | 3.2 | 4 (12-30 20:13Z) |
 
 ### Last 48 samples
 
 ```
 region           oldest → newest (48 h, one char per sample)
 ap-east-1        999999999999999999999999999999999999999999999999
-ap-northeast-1   222222222222222222222222222222222222222221112222
-ap-northeast-2   999999999945676899999999999999898721256987999999
+ap-northeast-1   222222222222222222222222222222222222222211122222
+ap-northeast-2   999999999456768999999999999998987212569879999999
 ap-south-1       111111111111111111111111111111111111111111111111
-ap-southeast-2   112111111111111118611111111111111111111111111111
-ap-southeast-3   999998845571778899998868988985844841157877566735
-us-east-1        999999999992222223222222222221111991112221111111
+ap-southeast-2   121111111111111186111111111111111111111111111111
+ap-southeast-3   999988455717788999988689889858448411578775667357
+us-east-1        999999999922222232222222222211119911122211111115
 us-east-2        999999999999999999999999999999999999999999999999
-us-west-2        999999699999999999992222533999999999999999922224
+us-west-2        999996999999999999922225339999999999999999222244
 ```
 
 ### Mean score by UTC hour
@@ -52,43 +52,43 @@ us-west-2        999999699999999999992222533999999999999999922224
 | region | samples | hours ≥ 5 | mean score | latest |
 |---|---|---|---|---|
 | ap-east-1 ape1-az1 | 221 | 4% | 1.4 | 1 (12-30 09:14Z) |
-| ap-east-1 ape1-az2 | 573 | 73% | 7.1 | 9 (12-30 19:12Z) |
+| ap-east-1 ape1-az2 | 574 | 73% | 7.1 | 9 (12-30 20:13Z) |
 | ap-northeast-1 apne1-az1 | 207 | 11% | 2.0 | 1 (12-30 19:12Z) |
 | ap-northeast-1 apne1-az4 | 336 | 35% | 4.0 | 1 (12-30 17:12Z) |
 | ap-northeast-2 apne2-az1 | 568 | 65% | 6.7 | 1 (12-30 16:14Z) |
 | ap-northeast-2 apne2-az3 | 632 | 68% | 6.8 | 1 (12-30 13:13Z) |
-| ap-northeast-2 apne2-az4 | 749 | 75% | 7.4 | 9 (12-30 19:12Z) |
+| ap-northeast-2 apne2-az4 | 750 | 75% | 7.4 | 9 (12-30 20:13Z) |
 | ap-south-1 aps1-az1 | 248 | 8% | 1.8 | 1 (12-30 13:13Z) |
 | ap-south-1 aps1-az3 | 199 | 14% | 2.6 | 1 (12-30 17:12Z) |
 | ap-southeast-2 apse2-az1 | 189 | 16% | 2.2 | 1 (12-30 17:12Z) |
 | ap-southeast-2 apse2-az2 | 114 | 0% | 1.0 | 1 (12-30 19:12Z) |
 | ap-southeast-3 apse3-az1 | 133 | 0% | 1.0 | 1 (12-29 17:12Z) |
-| ap-southeast-3 apse3-az3 | 490 | 47% | 4.8 | 5 (12-30 19:12Z) |
+| ap-southeast-3 apse3-az3 | 491 | 47% | 4.8 | 7 (12-30 20:13Z) |
 | us-east-1 use1-az1 | 156 | 1% | 1.1 | 1 (12-30 19:12Z) |
-| us-east-1 use1-az2 | 196 | 5% | 1.5 | 1 (12-30 07:14Z) |
+| us-east-1 use1-az2 | 197 | 5% | 1.5 | 1 (12-30 20:13Z) |
 | us-east-1 use1-az4 | 289 | 21% | 3.0 | 1 (12-30 18:15Z) |
-| us-east-1 use1-az5 | 258 | 32% | 3.6 | 1 (12-30 17:12Z) |
-| us-east-1 use1-az6 | 229 | 23% | 3.0 | 1 (12-30 13:13Z) |
+| us-east-1 use1-az5 | 259 | 32% | 3.6 | 4 (12-30 20:13Z) |
+| us-east-1 use1-az6 | 230 | 23% | 3.0 | 1 (12-30 20:13Z) |
 | us-east-2 use2-az1 | 385 | 55% | 5.4 | 9 (12-30 09:14Z) |
-| us-east-2 use2-az2 | 436 | 61% | 6.0 | 9 (12-30 19:12Z) |
-| us-east-2 use2-az3 | 471 | 58% | 5.9 | 9 (12-30 19:12Z) |
-| us-west-2 usw2-az1 | 331 | 45% | 4.8 | 2 (12-30 19:12Z) |
+| us-east-2 use2-az2 | 437 | 61% | 6.0 | 9 (12-30 20:13Z) |
+| us-east-2 use2-az3 | 472 | 58% | 5.9 | 9 (12-30 20:13Z) |
+| us-west-2 usw2-az1 | 332 | 45% | 4.8 | 2 (12-30 20:13Z) |
 | us-west-2 usw2-az2 | 227 | 31% | 3.6 | 1 (12-30 19:12Z) |
-| us-west-2 usw2-az3 | 363 | 34% | 3.9 | 3 (12-30 14:15Z) |
+| us-west-2 usw2-az3 | 364 | 34% | 3.9 | 1 (12-30 20:13Z) |
 
 ## g-xlarge-trio (g5.xlarge, g4dn.xlarge, g6.xlarge)
 
 | region | samples | hours ≥ 5 | mean score | latest |
 |---|---|---|---|---|
-| ap-east-1 | 800 | 81% | 7.9 | 9 (12-30 19:12Z) |
-| ap-northeast-1 | 800 | 76% | 7.3 | 9 (12-30 19:12Z) |
-| ap-northeast-2 | 800 | 100% | 9.0 | 9 (12-30 19:12Z) |
-| ap-south-1 | 800 | 47% | 5.0 | 1 (12-30 19:12Z) |
-| ap-southeast-2 | 800 | 40% | 4.5 | 9 (12-30 19:12Z) |
-| ap-southeast-3 | 800 | 32% | 3.5 | 5 (12-30 19:12Z) |
-| us-east-1 | 800 | 81% | 7.2 | 7 (12-30 19:12Z) |
-| us-east-2 | 800 | 76% | 7.2 | 9 (12-30 19:12Z) |
-| us-west-2 | 800 | 65% | 6.5 | 9 (12-30 19:12Z) |
+| ap-east-1 | 801 | 81% | 7.9 | 9 (12-30 20:13Z) |
+| ap-northeast-1 | 801 | 76% | 7.3 | 9 (12-30 20:13Z) |
+| ap-northeast-2 | 801 | 100% | 9.0 | 9 (12-30 20:13Z) |
+| ap-south-1 | 801 | 47% | 5.0 | 1 (12-30 20:13Z) |
+| ap-southeast-2 | 801 | 40% | 4.5 | 8 (12-30 20:13Z) |
+| ap-southeast-3 | 801 | 32% | 3.5 | 7 (12-30 20:13Z) |
+| us-east-1 | 801 | 81% | 7.2 | 9 (12-30 20:13Z) |
+| us-east-2 | 801 | 76% | 7.2 | 9 (12-30 20:13Z) |
+| us-west-2 | 801 | 65% | 6.5 | 7 (12-30 20:13Z) |
 
 ### Last 48 samples
 
@@ -96,13 +96,13 @@ us-west-2        999999699999999999992222533999999999999999922224
 region           oldest → newest (48 h, one char per sample)
 ap-east-1        999999999999999999999999999999999999999999999999
 ap-northeast-1   999999999999999999999999999999999999999999999999
-ap-northeast-2   999999999999899999999999999999999996999999999999
+ap-northeast-2   999999999998999999999999999999999969999999999999
 ap-south-1       111111111111111111111111111111111111111111111111
-ap-southeast-2   132111191111999999999919999999999999999999999999
-ap-southeast-3   999998845571778899998868988985844741157877566735
-us-east-1        999999999999999999999999999999999999999999999997
+ap-southeast-2   321111911119999999999199999999999999999999999998
+ap-southeast-3   999988455717788999988689889858447411578775667357
+us-east-1        999999999999999999999999999999999999999999999979
 us-east-2        999999999999999999999999999999999999999999999999
-us-west-2        999999999999999999999999539999999999999999999999
+us-west-2        999999999999999999999995399999999999999999999997
 ```
 
 ### Mean score by UTC hour
@@ -125,16 +125,16 @@ us-west-2        999999999999999999999999539999999999999999999999
 
 | region | samples | hours ≥ 5 | mean score | latest |
 |---|---|---|---|---|
-| ap-east-1 ape1-az1 | 533 | 90% | 8.4 | 9 (12-30 19:12Z) |
-| ap-east-1 ape1-az2 | 460 | 91% | 8.5 | 9 (12-30 15:13Z) |
-| ap-east-1 ape1-az3 | 518 | 92% | 8.5 | 9 (12-30 19:12Z) |
-| ap-northeast-1 apne1-az1 | 317 | 97% | 8.8 | 9 (12-30 19:12Z) |
-| ap-northeast-1 apne1-az2 | 339 | 92% | 8.5 | 9 (12-30 19:12Z) |
-| ap-northeast-1 apne1-az4 | 400 | 99% | 8.9 | 9 (12-30 19:12Z) |
+| ap-east-1 ape1-az1 | 534 | 90% | 8.4 | 9 (12-30 20:13Z) |
+| ap-east-1 ape1-az2 | 461 | 91% | 8.5 | 9 (12-30 20:13Z) |
+| ap-east-1 ape1-az3 | 519 | 92% | 8.5 | 9 (12-30 20:13Z) |
+| ap-northeast-1 apne1-az1 | 318 | 97% | 8.8 | 9 (12-30 20:13Z) |
+| ap-northeast-1 apne1-az2 | 340 | 92% | 8.5 | 9 (12-30 20:13Z) |
+| ap-northeast-1 apne1-az4 | 401 | 99% | 8.9 | 9 (12-30 20:13Z) |
 | ap-northeast-2 apne2-az1 | 561 | 100% | 9.0 | 9 (12-30 11:12Z) |
 | ap-northeast-2 apne2-az2 | 160 | 90% | 8.4 | 9 (12-30 19:12Z) |
-| ap-northeast-2 apne2-az3 | 576 | 100% | 9.0 | 9 (12-30 15:13Z) |
-| ap-northeast-2 apne2-az4 | 482 | 90% | 8.4 | 9 (12-30 19:12Z) |
+| ap-northeast-2 apne2-az3 | 577 | 100% | 9.0 | 9 (12-30 20:13Z) |
+| ap-northeast-2 apne2-az4 | 483 | 90% | 8.4 | 9 (12-30 20:13Z) |
 | ap-south-1 aps1-az1 | 198 | 89% | 8.3 | 9 (12-21 22:31Z) |
 | ap-south-1 aps1-az2 | 203 | 82% | 7.9 | 9 (12-20 23:25Z) |
 | ap-south-1 aps1-az3 | 227 | 91% | 8.4 | 9 (11-30 19:13Z) |
@@ -146,11 +146,11 @@ us-west-2        999999999999999999999999539999999999999999999999
 | us-east-1 use1-az1 | 63 | 73% | 7.0 | 9 (12-30 06:21Z) |
 | us-east-1 use1-az2 | 209 | 99% | 8.9 | 9 (12-30 14:15Z) |
 | us-east-1 use1-az4 | 234 | 92% | 8.5 | 9 (12-30 18:15Z) |
-| us-east-1 use1-az5 | 200 | 99% | 8.9 | 9 (12-30 15:13Z) |
+| us-east-1 use1-az5 | 201 | 99% | 8.9 | 9 (12-30 20:13Z) |
 | us-east-1 use1-az6 | 233 | 95% | 8.6 | 9 (12-30 18:15Z) |
 | us-east-2 use2-az1 | 318 | 98% | 8.9 | 9 (12-30 19:12Z) |
 | us-east-2 use2-az2 | 325 | 99% | 8.9 | 9 (12-30 15:13Z) |
-| us-east-2 use2-az3 | 357 | 97% | 8.8 | 9 (12-30 19:12Z) |
+| us-east-2 use2-az3 | 358 | 97% | 8.8 | 9 (12-30 20:13Z) |
 | us-west-2 usw2-az1 | 205 | 99% | 8.9 | 9 (12-30 12:18Z) |
 | us-west-2 usw2-az2 | 190 | 94% | 8.6 | 9 (12-30 19:12Z) |
 | us-west-2 usw2-az3 | 262 | 93% | 8.5 | 9 (12-30 16:14Z) |
@@ -160,43 +160,43 @@ us-west-2        999999999999999999999999539999999999999999999999
 
 | region | az | product | $/h | sampled |
 |---|---|---|---|---|
-| ap-northeast-1 | ap-northeast-1a | Linux/UNIX | 0.714800 | 2026-12-30T19:12:04Z |
-| ap-northeast-1 | ap-northeast-1a | Windows | 0.713100 | 2026-12-30T19:12:04Z |
-| ap-northeast-1 | ap-northeast-1c | Linux/UNIX | 0.682300 | 2026-12-30T19:12:04Z |
-| ap-northeast-1 | ap-northeast-1c | Windows | 0.685500 | 2026-12-30T19:12:04Z |
-| ap-northeast-2 | ap-northeast-2a | Linux/UNIX | 0.678900 | 2026-12-30T19:12:04Z |
-| ap-northeast-2 | ap-northeast-2a | Windows | 0.629100 | 2026-12-30T19:12:04Z |
-| ap-northeast-2 | ap-northeast-2c | Linux/UNIX | 0.684800 | 2026-12-30T19:12:04Z |
-| ap-northeast-2 | ap-northeast-2c | Windows | 0.617900 | 2026-12-30T19:12:04Z |
-| ap-northeast-2 | ap-northeast-2d | Linux/UNIX | 0.594200 | 2026-12-30T19:12:04Z |
-| ap-northeast-2 | ap-northeast-2d | Windows | 0.615200 | 2026-12-30T19:12:04Z |
-| ap-south-1 | ap-south-1a | Linux/UNIX | 0.625900 | 2026-12-30T19:12:04Z |
-| ap-south-1 | ap-south-1a | Windows | 0.304800 | 2026-12-30T19:12:04Z |
-| ap-south-1 | ap-south-1b | Linux/UNIX | 0.652900 | 2026-12-30T19:12:04Z |
-| ap-south-1 | ap-south-1b | Windows | 0.337900 | 2026-12-30T19:12:04Z |
-| ap-southeast-2 | ap-southeast-2a | Linux/UNIX | 0.611500 | 2026-12-30T19:12:04Z |
-| ap-southeast-2 | ap-southeast-2a | Windows | 0.494700 | 2026-12-30T19:12:04Z |
-| ap-southeast-2 | ap-southeast-2c | Linux/UNIX | 0.590000 | 2026-12-30T19:12:04Z |
-| ap-southeast-2 | ap-southeast-2c | Windows | 0.363200 | 2026-12-30T19:12:04Z |
-| us-east-1 | us-east-1a | Linux/UNIX | 0.525200 | 2026-12-30T19:12:04Z |
-| us-east-1 | us-east-1a | Windows | 0.284600 | 2026-12-30T19:12:04Z |
-| us-east-1 | us-east-1b | Linux/UNIX | 0.779600 | 2026-12-30T19:12:04Z |
-| us-east-1 | us-east-1b | Windows | 0.318800 | 2026-12-30T19:12:04Z |
-| us-east-1 | us-east-1c | Linux/UNIX | 0.609100 | 2026-12-30T19:12:04Z |
-| us-east-1 | us-east-1c | Windows | 0.289600 | 2026-12-30T19:12:04Z |
-| us-east-1 | us-east-1d | Linux/UNIX | 0.558000 | 2026-12-30T19:12:04Z |
-| us-east-1 | us-east-1d | Windows | 0.286100 | 2026-12-30T19:12:04Z |
-| us-east-1 | us-east-1f | Linux/UNIX | 0.653300 | 2026-12-30T19:12:04Z |
-| us-east-1 | us-east-1f | Windows | 0.285900 | 2026-12-30T19:12:04Z |
-| us-east-2 | us-east-2a | Linux/UNIX | 0.588000 | 2026-12-30T19:12:04Z |
-| us-east-2 | us-east-2a | Windows | 0.540000 | 2026-12-30T19:12:04Z |
-| us-east-2 | us-east-2b | Linux/UNIX | 0.556500 | 2026-12-30T19:12:04Z |
-| us-east-2 | us-east-2b | Windows | 0.549200 | 2026-12-30T19:12:04Z |
-| us-east-2 | us-east-2c | Linux/UNIX | 0.493700 | 2026-12-30T19:12:04Z |
-| us-east-2 | us-east-2c | Windows | 0.533800 | 2026-12-30T19:12:04Z |
-| us-west-2 | us-west-2a | Linux/UNIX | 0.496900 | 2026-12-30T19:12:04Z |
-| us-west-2 | us-west-2a | Windows | 0.299100 | 2026-12-30T19:12:04Z |
-| us-west-2 | us-west-2b | Linux/UNIX | 0.593600 | 2026-12-30T19:12:04Z |
-| us-west-2 | us-west-2b | Windows | 0.300200 | 2026-12-30T19:12:04Z |
-| us-west-2 | us-west-2c | Linux/UNIX | 0.489200 | 2026-12-30T19:12:04Z |
-| us-west-2 | us-west-2c | Windows | 0.307300 | 2026-12-30T19:12:04Z |
+| ap-northeast-1 | ap-northeast-1a | Linux/UNIX | 0.714800 | 2026-12-30T20:13:45Z |
+| ap-northeast-1 | ap-northeast-1a | Windows | 0.713100 | 2026-12-30T20:13:45Z |
+| ap-northeast-1 | ap-northeast-1c | Linux/UNIX | 0.682300 | 2026-12-30T20:13:45Z |
+| ap-northeast-1 | ap-northeast-1c | Windows | 0.685500 | 2026-12-30T20:13:45Z |
+| ap-northeast-2 | ap-northeast-2a | Linux/UNIX | 0.678900 | 2026-12-30T20:13:45Z |
+| ap-northeast-2 | ap-northeast-2a | Windows | 0.629100 | 2026-12-30T20:13:45Z |
+| ap-northeast-2 | ap-northeast-2c | Linux/UNIX | 0.684800 | 2026-12-30T20:13:45Z |
+| ap-northeast-2 | ap-northeast-2c | Windows | 0.617900 | 2026-12-30T20:13:45Z |
+| ap-northeast-2 | ap-northeast-2d | Linux/UNIX | 0.594200 | 2026-12-30T20:13:45Z |
+| ap-northeast-2 | ap-northeast-2d | Windows | 0.615200 | 2026-12-30T20:13:45Z |
+| ap-south-1 | ap-south-1a | Linux/UNIX | 0.625900 | 2026-12-30T20:13:45Z |
+| ap-south-1 | ap-south-1a | Windows | 0.304800 | 2026-12-30T20:13:45Z |
+| ap-south-1 | ap-south-1b | Linux/UNIX | 0.652900 | 2026-12-30T20:13:45Z |
+| ap-south-1 | ap-south-1b | Windows | 0.337900 | 2026-12-30T20:13:45Z |
+| ap-southeast-2 | ap-southeast-2a | Linux/UNIX | 0.611500 | 2026-12-30T20:13:45Z |
+| ap-southeast-2 | ap-southeast-2a | Windows | 0.494700 | 2026-12-30T20:13:45Z |
+| ap-southeast-2 | ap-southeast-2c | Linux/UNIX | 0.590000 | 2026-12-30T20:13:45Z |
+| ap-southeast-2 | ap-southeast-2c | Windows | 0.363200 | 2026-12-30T20:13:45Z |
+| us-east-1 | us-east-1a | Linux/UNIX | 0.525200 | 2026-12-30T20:13:45Z |
+| us-east-1 | us-east-1a | Windows | 0.284600 | 2026-12-30T20:13:45Z |
+| us-east-1 | us-east-1b | Linux/UNIX | 0.779600 | 2026-12-30T20:13:45Z |
+| us-east-1 | us-east-1b | Windows | 0.317500 | 2026-12-30T20:13:45Z |
+| us-east-1 | us-east-1c | Linux/UNIX | 0.604600 | 2026-12-30T20:13:45Z |
+| us-east-1 | us-east-1c | Windows | 0.289500 | 2026-12-30T20:13:45Z |
+| us-east-1 | us-east-1d | Linux/UNIX | 0.558000 | 2026-12-30T20:13:45Z |
+| us-east-1 | us-east-1d | Windows | 0.286100 | 2026-12-30T20:13:45Z |
+| us-east-1 | us-east-1f | Linux/UNIX | 0.650500 | 2026-12-30T20:13:45Z |
+| us-east-1 | us-east-1f | Windows | 0.285900 | 2026-12-30T20:13:45Z |
+| us-east-2 | us-east-2a | Linux/UNIX | 0.588000 | 2026-12-30T20:13:45Z |
+| us-east-2 | us-east-2a | Windows | 0.540000 | 2026-12-30T20:13:45Z |
+| us-east-2 | us-east-2b | Linux/UNIX | 0.556500 | 2026-12-30T20:13:45Z |
+| us-east-2 | us-east-2b | Windows | 0.549200 | 2026-12-30T20:13:45Z |
+| us-east-2 | us-east-2c | Linux/UNIX | 0.493700 | 2026-12-30T20:13:45Z |
+| us-east-2 | us-east-2c | Windows | 0.533800 | 2026-12-30T20:13:45Z |
+| us-west-2 | us-west-2a | Linux/UNIX | 0.496900 | 2026-12-30T20:13:45Z |
+| us-west-2 | us-west-2a | Windows | 0.299100 | 2026-12-30T20:13:45Z |
+| us-west-2 | us-west-2b | Linux/UNIX | 0.593600 | 2026-12-30T20:13:45Z |
+| us-west-2 | us-west-2b | Windows | 0.300200 | 2026-12-30T20:13:45Z |
+| us-west-2 | us-west-2c | Linux/UNIX | 0.489200 | 2026-12-30T20:13:45Z |
+| us-west-2 | us-west-2c | Windows | 0.307300 | 2026-12-30T20:13:45Z |
