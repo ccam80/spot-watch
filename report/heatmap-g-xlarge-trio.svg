@@ -218,7 +218,7 @@
 <text x="598" y="111">6</text>
 <rect x="614" y="96" width="21" height="21" fill="rgb(87,212,87)"/>
 <text x="620" y="111">7</text>
-<rect x="636" y="96" width="21" height="21" fill="rgb(84,213,84)"/>
+<rect x="636" y="96" width="21" height="21" fill="rgb(83,214,83)"/>
 <text x="642" y="111">7</text>
 <text x="4" y="133">ap-southeast-2</text>
 <rect x="130" y="118" width="21" height="21" fill="rgb(145,183,145)"/>
@@ -267,7 +267,7 @@
 <text x="598" y="133">4</text>
 <rect x="614" y="118" width="21" height="21" fill="rgb(156,177,156)"/>
 <text x="620" y="133">4</text>
-<rect x="636" y="118" width="21" height="21" fill="rgb(164,173,164)"/>
+<rect x="636" y="118" width="21" height="21" fill="rgb(162,174,162)"/>
 <text x="642" y="133">4</text>
 <text x="4" y="155">ap-southeast-3</text>
 <rect x="130" y="140" width="21" height="21" fill="rgb(164,173,164)"/>
@@ -316,8 +316,8 @@
 <text x="598" y="155">4</text>
 <rect x="614" y="140" width="21" height="21" fill="rgb(132,189,132)"/>
 <text x="620" y="155">5</text>
-<rect x="636" y="140" width="21" height="21" fill="rgb(141,185,141)"/>
-<text x="642" y="155">4</text>
+<rect x="636" y="140" width="21" height="21" fill="rgb(139,186,139)"/>
+<text x="642" y="155">5</text>
 <text x="4" y="177">us-east-1</text>
 <rect x="130" y="162" width="21" height="21" fill="rgb(63,224,63)"/>
 <text x="136" y="177">8</text>
@@ -365,7 +365,7 @@
 <text x="598" y="177">7</text>
 <rect x="614" y="162" width="21" height="21" fill="rgb(75,218,75)"/>
 <text x="620" y="177">7</text>
-<rect x="636" y="162" width="21" height="21" fill="rgb(79,216,79)"/>
+<rect x="636" y="162" width="21" height="21" fill="rgb(78,216,78)"/>
 <text x="642" y="177">7</text>
 <text x="4" y="199">us-east-2</text>
 <rect x="130" y="184" width="21" height="21" fill="rgb(73,219,73)"/>
@@ -414,7 +414,7 @@
 <text x="598" y="199">6</text>
 <rect x="614" y="184" width="21" height="21" fill="rgb(97,207,97)"/>
 <text x="620" y="199">6</text>
-<rect x="636" y="184" width="21" height="21" fill="rgb(95,208,95)"/>
+<rect x="636" y="184" width="21" height="21" fill="rgb(94,208,94)"/>
 <text x="642" y="199">6</text>
 <text x="4" y="221">us-west-2</text>
 <rect x="130" y="206" width="21" height="21" fill="rgb(89,211,89)"/>
@@ -463,6 +463,6 @@
 <text x="598" y="221">6</text>
 <rect x="614" y="206" width="21" height="21" fill="rgb(106,202,106)"/>
 <text x="620" y="221">6</text>
-<rect x="636" y="206" width="21" height="21" fill="rgb(103,204,103)"/>
+<rect x="636" y="206" width="21" height="21" fill="rgb(101,205,101)"/>
 <text x="642" y="221">6</text>
 </svg>
