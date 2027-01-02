@@ -37,7 +37,7 @@
 <text x="224" y="45">7</text>
 <rect x="240" y="30" width="21" height="21" fill="rgb(50,230,50)"/>
 <text x="246" y="45">8</text>
-<rect x="262" y="30" width="21" height="21" fill="rgb(60,225,60)"/>
+<rect x="262" y="30" width="21" height="21" fill="rgb(58,226,58)"/>
 <text x="268" y="45">8</text>
 <rect x="284" y="30" width="21" height="21" fill="rgb(36,237,36)"/>
 <text x="290" y="45">9</text>
@@ -86,7 +86,7 @@
 <text x="224" y="67">5</text>
 <rect x="240" y="52" width="21" height="21" fill="rgb(120,195,120)"/>
 <text x="246" y="67">5</text>
-<rect x="262" y="52" width="21" height="21" fill="rgb(122,194,122)"/>
+<rect x="262" y="52" width="21" height="21" fill="rgb(119,196,119)"/>
 <text x="268" y="67">5</text>
 <rect x="284" y="52" width="21" height="21" fill="rgb(131,190,131)"/>
 <text x="290" y="67">5</text>
@@ -184,7 +184,7 @@
 <text x="224" y="111">5</text>
 <rect x="240" y="96" width="21" height="21" fill="rgb(133,189,133)"/>
 <text x="246" y="111">5</text>
-<rect x="262" y="96" width="21" height="21" fill="rgb(141,185,141)"/>
+<rect x="262" y="96" width="21" height="21" fill="rgb(143,184,143)"/>
 <text x="268" y="111">4</text>
 <rect x="284" y="96" width="21" height="21" fill="rgb(185,163,185)"/>
 <text x="290" y="111">3</text>
@@ -233,7 +233,7 @@
 <text x="224" y="133">3</text>
 <rect x="240" y="118" width="21" height="21" fill="rgb(162,174,162)"/>
 <text x="246" y="133">4</text>
-<rect x="262" y="118" width="21" height="21" fill="rgb(156,177,156)"/>
+<rect x="262" y="118" width="21" height="21" fill="rgb(152,179,152)"/>
 <text x="268" y="133">4</text>
 <rect x="284" y="118" width="21" height="21" fill="rgb(183,164,183)"/>
 <text x="290" y="133">3</text>
@@ -282,7 +282,7 @@
 <text x="224" y="155">2</text>
 <rect x="240" y="140" width="21" height="21" fill="rgb(188,161,188)"/>
 <text x="246" y="155">3</text>
-<rect x="262" y="140" width="21" height="21" fill="rgb(205,153,205)"/>
+<rect x="262" y="140" width="21" height="21" fill="rgb(206,152,206)"/>
 <text x="268" y="155">2</text>
 <rect x="284" y="140" width="21" height="21" fill="rgb(219,146,219)"/>
 <text x="290" y="155">1</text>
@@ -429,7 +429,7 @@
 <text x="224" y="221">6</text>
 <rect x="240" y="206" width="21" height="21" fill="rgb(71,220,71)"/>
 <text x="246" y="221">7</text>
-<rect x="262" y="206" width="21" height="21" fill="rgb(52,229,52)"/>
+<rect x="262" y="206" width="21" height="21" fill="rgb(51,230,51)"/>
 <text x="268" y="221">8</text>
 <rect x="284" y="206" width="21" height="21" fill="rgb(70,220,70)"/>
 <text x="290" y="221">7</text>
